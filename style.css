@@ -1,0 +1,15 @@
+div {
+  width: 300px; /* largeur fixe de 300 pixels */
+  height: 150px; /* hauteur fixe de 150 pixels */
+  background-color: lightblue;
+  border: 2px solid navy;
+  /* overflow: hidden; */
+}
+
+.over {
+  width: 300px; /* largeur fixe de 300 pixels */
+  height: 150px; /* hauteur fixe de 150 pixels */
+  background-color: lightblue;
+  border: 2px solid navy;
+  overflow: hidden;
+}

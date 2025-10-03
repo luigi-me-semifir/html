@@ -1,0 +1,28 @@
+/* style.css */
+body {
+  font-family: Verdana, sans-serif;
+  background-color: #fffaf0;
+  margin: 30px;
+}
+
+#special {
+  color: darkred;
+  text-align: center;
+  font-size: 28px;
+}
+
+.important {
+  border: 1px solid gray;
+  padding: 10px;
+  background-color: #ffefef;
+}
+
+ul {
+  margin-top: 15px;
+}
+
+img {
+  display: block;
+  margin: 10px auto;
+  border: 3px solid black;
+}

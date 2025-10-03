@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta name="description" content="Site de démonstration HTML." />
+      <meta name="keywords" content="HTML, CSS, tutoriel" />
+      <title>Page HTML</title>
+    </head>
+  <body>
+    <header style="background-color: aqua">
+      <h1>Mon site</h1>
+    </header>
+
+    <nav style="background-color: red">
+      <a href="#">Accueil</a> | <a href="#">Articles</a> |
+      <a href="#">Contact</a>
+    </nav>
+
+    <main style="background-color: yellow">
+      <section style="background-color: yellowgreen">
+        <article style="background-color: green">
+          <h2>Article 1</h2>
+          <p>Contenu de l’article…</p>
+        </article>
+      </section>
+    </main>
+
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>Âge</th>
+          <th>Ville</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Jean</td>
+          <td>25</td>
+          <td>Paris</td>
+        </tr>
+        <tr>
+          <td>Marie</td>
+          <td>30</td>
+          <td>Lyon</td>
+        </tr>
+      </tbody>
+    </table>
+    <br />
+    <br />
+
+    <form action="/traitement" method="post">
+      <label for="nom">Nom :</label>
+      <input type="text" id="nom" name="nom" />
+      <br />
+      <br />
+
+      <label for="email">Email :</label>
+      <input type="email" id="email" name="email" /><br />
+      <br />
+
+      <button type="submit">Envoyer</button>
+    </form>
+    <br />
+    <br />
+
+    <form>
+      <label for="ville">Ville :</label>
+      <select id="ville" name="ville">
+        <option>Paris</option>
+        <option>Lyon</option>
+        <option>Marseille</option></select
+      ><br /><br />
+
+      <label>
+        <input type="checkbox" name="newsletter" /> S’abonner à la newsletter </label
+      ><br /><br />
+
+      <label> <input type="radio" name="genre" value="H" /> Homme </label>
+      <label> <input type="radio" name="genre" value="F" /> Femme </label>
+    </form>
+
+    <footer style="background-color: plum">
+      <p>&copy; 2025 Mon site</p>
+    </footer>
+  </body>
+</html>

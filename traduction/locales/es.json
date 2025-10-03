@@ -1,0 +1,22 @@
+{
+  "title": "Demostración i18n",
+  "subtitle": "Internacionalización con archivos JSON separados",
+  "welcome": "Bienvenido",
+  "description": "Esta aplicación demuestra cómo implementar la internacionalización (i18n) cargando archivos JSON separados para cada idioma. Cada idioma se almacena en su propio archivo JSON (fr.json, en.json, es.json, de.json).",
+  "languages": "Idiomas",
+  "switches": "Cambios",
+  "nameLabel": "Nombre",
+  "namePlaceholder": "Introduce tu nombre",
+  "emailLabel": "Correo electrónico",
+  "emailPlaceholder": "Introduce tu correo",
+  "countryLabel": "País",
+  "selectCountry": "Selecciona un país",
+  "france": "Francia",
+  "usa": "Estados Unidos",
+  "spain": "España",
+  "germany": "Alemania",
+  "submit": "Enviar",
+  "successMessage": "¡Formulario enviado con éxito!",
+  "currentJson": "Archivo JSON actual:",
+  "loadingError": "Error al cargar el idioma"
+}

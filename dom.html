@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="monBouton">Cliquez-moi !</button>
+    <p id="message"></p>
+
+    <input id="champ" placeholder="Tapez ici" />
+    <script>
+      const monBouton = document.getElementById("monBouton");
+      const messageAffiche = document.getElementById("message");
+
+      // Ajout d'un écouteur d'événement pour le clic
+      monBouton.addEventListener("click", function () {
+        messageAffiche.textContent = "Bouton cliqué !";
+        messageAffiche.style.color = "blue";
+      });
+
+      const champ = document.getElementById("champ");
+      champ.addEventListener("input", () => {
+        console.log("Texte saisi :", champ.value);
+      });
+    </script>
+  </body>
+</html>

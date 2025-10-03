@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Exemple de page structurée avec HTML5" />
+    <title>Exemple Structure Avancée</title>
+  </head>
+  <body>
+    <header>
+      <h1>Ma boutique</h1>
+      <nav>
+        <a href="#">Accueil</a> | <a href="#">Produits</a> |
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section tableau -->
+      <section>
+        <h2>Liste des produits</h2>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Nom</th>
+              <th>Prix</th>
+              <th>Stock</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ordinateur</td>
+              <td>799 €</td>
+              <td>Disponible</td>
+            </tr>
+            <tr>
+              <td>Smartphone</td>
+              <td>499 €</td>
+              <td>En rupture</td>
+            </tr>
+            <tr>
+              <td>Casque audio</td>
+              <td>99 €</td>
+              <td>Disponible</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Section formulaire -->
+      <section>
+        <h2>Formulaire de contact</h2>
+        <form action="/traitement" method="post">
+          <label for="nom">Nom :</label>
+          <input type="text" id="nom" name="nom" /><br /><br />
+
+          <label for="email">Email :</label>
+          <input type="email" id="email" name="email" /><br /><br />
+
+          <label for="ville">Ville :</label>
+          <select id="ville" name="ville">
+            <option>Paris</option>
+            <option>Lyon</option>
+            <option>Marseille</option></select
+          ><br /><br />
+
+          <label>
+            <input type="checkbox" name="newsletter" /> S’inscrire à la
+            newsletter </label
+          ><br /><br />
+
+          <button type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Ma boutique - Tous droits réservés</p>
+    </footer>
+  </body>
+</html>

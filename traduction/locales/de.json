@@ -1,0 +1,22 @@
+{
+  "title": "i18n Demonstration",
+  "subtitle": "Internationalisierung mit separaten JSON-Dateien",
+  "welcome": "Willkommen",
+  "description": "Diese Anwendung zeigt, wie man Internationalisierung (i18n) durch Laden separater JSON-Dateien für jede Sprache implementiert. Jede Sprache wird in ihrer eigenen JSON-Datei gespeichert (fr.json, en.json, es.json, de.json).",
+  "languages": "Sprachen",
+  "switches": "Wechsel",
+  "nameLabel": "Name",
+  "namePlaceholder": "Geben Sie Ihren Namen ein",
+  "emailLabel": "E-Mail",
+  "emailPlaceholder": "Geben Sie Ihre E-Mail ein",
+  "countryLabel": "Land",
+  "selectCountry": "Wählen Sie ein Land",
+  "france": "Frankreich",
+  "usa": "Vereinigte Staaten",
+  "spain": "Spanien",
+  "germany": "Deutschland",
+  "submit": "Senden",
+  "successMessage": "Formular erfolgreich gesendet!",
+  "currentJson": "Aktuelle JSON-Datei:",
+  "loadingError": "Fehler beim Laden der Sprache"
+}

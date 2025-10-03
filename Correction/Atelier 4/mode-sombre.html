@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Mode Sombre - Demo</title>
+  </head>
+  <body class="light-mode">
+    <div class="container">
+      <header>
+        <h1>🌓 Mode Sombre</h1>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Basculer le thème"
+        >
+          <div class="toggle-slider">☀️</div>
+        </button>
+      </header>
+
+      <div class="content">
+        <h2>Bienvenue !</h2>
+        <p>
+          Cette page démontre la mise en place d'un système de mode sombre en
+          utilisant uniquement HTML, CSS et JavaScript vanilla avec manipulation
+          du DOM.
+        </p>
+        <p>
+          Le thème choisi est automatiquement sauvegardé et restauré à chaque
+          visite. Cliquez sur le bouton en haut à droite pour basculer entre les
+          modes.
+        </p>
+        <div class="info-box">
+          <strong>💡 Fonctionnalités :</strong>
+          <ul style="margin-left: 1.5rem; margin-top: 0.5rem">
+            <li>Transition fluide entre les thèmes</li>
+            <li>Sauvegarde du choix de l'utilisateur</li>
+            <li>Manipulation du DOM en JavaScript vanilla</li>
+            <li>Design responsive et accessible</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="status" id="themeStatus">Mode actuel : Clair ☀️</div>
+    </div>
+    <script src="mode-sombre.js"></script>
+  </body>
+</html>
